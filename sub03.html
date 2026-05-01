@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>브레드 빵공장</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-sub">
+    <header id="site-header" class="site-header page-section page-section--header">
+        <div class="header-bar">
+            <a href="index.html" class="header-brand" aria-label="홈">
+                <img class="header-brand__icon" src="img/logo.svg" width="28" height="28" alt="">
+                <span>브레드 빵공장</span>
+            </a>
+            <nav aria-label="주요 메뉴">
+                <ul class="header-nav" id="header-menu">
+                    <li data-menuanchor="intro"><a href="/sub01.html">회사소개</a></li>
+                    <li data-menuanchor="product"><a href="/sub02.html">생산과정</a></li>
+                    <li data-menuanchor="online"><a href="/sub03.html" aria-current="page">제품소개</a></li>
+                    <li data-menuanchor="community"><a href="/sub04.html">공지사항</a></li>
+                </ul>
+            </nav>
+            <button type="button" class="header-cta">문의하기</button>
+        </div>
+    </header>
+    <main class="sub-main page-section page-section--main" id="main-content">
+        <div class="sub-main__inner sub-main__inner--product">
+            <section class="product-album" aria-labelledby="product-album-heading">
+                <header class="product-album__header">
+                    <h1 id="product-album-heading" class="product-album__page-title">제품소개</h1>
+                    <div class="product-album__toolbar">
+                        <nav class="product-album__tabs" aria-label="제품 분류">
+                            <ul class="product-album__tab-list">
+                                <li><a href="#" class="product-album__tab is-active">전체</a></li>
+                                <li><a href="#" class="product-album__tab">식빵·롤</a></li>
+                                <li><a href="#" class="product-album__tab">페이스트리</a></li>
+                                <li><a href="#" class="product-album__tab">건강빵</a></li>
+                            </ul>
+                        </nav>
+                        <div class="product-album__search">
+                            <label class="visually-hidden" for="product-search">제품 검색</label>
+                            <input id="product-search" class="product-album__search-input" type="search" placeholder="제품명 검색" autocomplete="off">
+                            <button type="button" class="product-album__search-btn" aria-label="검색">⌕</button>
+                        </div>
+                    </div>
+                </header>
+                <ul class="product-album__grid">
+                    <li>
+                        <article class="product-album-card">
+                            <a href="#" class="product-album-card__link">
+                                <div class="product-album-card__visual">
+                                    <span class="product-album-card__badge" aria-hidden="true">브레드 빵공장</span>
+                                    <div class="product-album-card__visual-inner">
+                                        <div class="product-album-card__img-wrap">
+                                            <img class="product-album-card__img" src="/img/img01.jpg" width="260" height="180" alt="소금 버터 식빵" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="product-album-card__overlay" aria-hidden="true">
+                                            <p class="product-album-card__overlay-title">소금 버터 식빵</p>
+                                            <p class="product-album-card__overlay-meta">480g · 밀 · 우유 · 계란</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-album-card__body">
+                                    <h3 class="product-album-card__title">《소금 버터 식빵》 | 식빵류</h3>
+                                    <p class="product-album-card__desc"><span class="product-album-card__label">특징</span> 잔잔한 단맛과 고소한 버터 풍미가 어우러진 시그니처 식빵입니다.</p>
+                                </div>
+                            </a>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="product-album-card">
+                            <a href="#" class="product-album-card__link">
+                                <div class="product-album-card__visual">
+                                    <span class="product-album-card__badge" aria-hidden="true">브레드 빵공장</span>
+                                    <div class="product-album-card__visual-inner">
+                                        <div class="product-album-card__img-wrap">
+                                            <img class="product-album-card__img" src="/img/img02.jpg" width="260" height="180" alt="크루아상" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="product-album-card__overlay" aria-hidden="true">
+                                            <p class="product-album-card__overlay-title">프렌치 크루아상</p>
+                                            <p class="product-album-card__overlay-meta">75g · 밀 · 우유 · 버터</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-album-card__body">
+                                    <h3 class="product-album-card__title">《프렌치 크루아상》 | 페이스트리</h3>
+                                    <p class="product-album-card__desc"><span class="product-album-card__label">특징</span> 겹겹이 접은 페이스트리와 진한 버터 향이 살아 있습니다.</p>
+                                </div>
+                            </a>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="product-album-card">
+                            <a href="#" class="product-album-card__link">
+                                <div class="product-album-card__visual">
+                                    <span class="product-album-card__badge" aria-hidden="true">브레드 빵공장</span>
+                                    <div class="product-album-card__visual-inner">
+                                        <div class="product-album-card__img-wrap">
+                                            <img class="product-album-card__img" src="/img/img03.jpg" width="260" height="180" alt="바게트" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="product-album-card__overlay" aria-hidden="true">
+                                            <p class="product-album-card__overlay-title">바게트 클래식</p>
+                                            <p class="product-album-card__overlay-meta">280g · 밀 · 물 · 소금</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-album-card__body">
+                                    <h3 class="product-album-card__title">《바게트 클래식》 | 식빵류</h3>
+                                    <p class="product-album-card__desc"><span class="product-album-card__label">특징</span> 얇고 바삭한 껍질과 쫀득한 속이 조화를 이룹니다.</p>
+                                </div>
+                            </a>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="product-album-card">
+                            <a href="#" class="product-album-card__link">
+                                <div class="product-album-card__visual">
+                                    <span class="product-album-card__badge" aria-hidden="true">브레드 빵공장</span>
+                                    <div class="product-album-card__visual-inner">
+                                        <div class="product-album-card__img-wrap">
+                                            <img class="product-album-card__img" src="/img/img04.jpg" width="260" height="180" alt="모닝 롤" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="product-album-card__overlay" aria-hidden="true">
+                                            <p class="product-album-card__overlay-title">모닝 우유 롤</p>
+                                            <p class="product-album-card__overlay-meta">55g × 6 · 밀 · 우유</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-album-card__body">
+                                    <h3 class="product-album-card__title">《모닝 우유 롤》 | 식빵·롤</h3>
+                                    <p class="product-album-card__desc"><span class="product-album-card__label">특징</span> 부드러운 식감과 담백한 우유 맛이 특징입니다.</p>
+                                </div>
+                            </a>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="product-album-card">
+                            <a href="#" class="product-album-card__link">
+                                <div class="product-album-card__visual">
+                                    <span class="product-album-card__badge" aria-hidden="true">브레드 빵공장</span>
+                                    <div class="product-album-card__visual-inner">
+                                        <div class="product-album-card__img-wrap">
+                                            <img class="product-album-card__img" src="/img/img05.jpg" width="260" height="180" alt="통밀빵" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="product-album-card__overlay" aria-hidden="true">
+                                            <p class="product-album-card__overlay-title">통밀 씨앗빵</p>
+                                            <p class="product-album-card__overlay-meta">420g · 통밀 · 해바라기씨</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-album-card__body">
+                                    <h3 class="product-album-card__title">《통밀 씨앗빵》 | 건강빵</h3>
+                                    <p class="product-album-card__desc"><span class="product-album-card__label">특징</span> 견과류와 씨앗의 고소함이 풍부한 데일리 건강빵입니다.</p>
+                                </div>
+                            </a>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="product-album-card">
+                            <a href="#" class="product-album-card__link">
+                                <div class="product-album-card__visual">
+                                    <span class="product-album-card__badge" aria-hidden="true">브레드 빵공장</span>
+                                    <div class="product-album-card__visual-inner">
+                                        <div class="product-album-card__img-wrap">
+                                            <img class="product-album-card__img" src="/img/img06.jpg" width="260" height="180" alt="도넛" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="product-album-card__overlay" aria-hidden="true">
+                                            <p class="product-album-card__overlay-title">글레이즈 도넛</p>
+                                            <p class="product-album-card__overlay-meta">65g · 밀 · 우유 · 설탕</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-album-card__body">
+                                    <h3 class="product-album-card__title">《글레이즈 도넛》 | 디저트</h3>
+                                    <p class="product-album-card__desc"><span class="product-album-card__label">특징</span> 달콤한 코팅과 촉촉한 속이 어우러진 디저트 라인입니다.</p>
+                                </div>
+                            </a>
+                        </article>
+                    </li>
+                </ul>
+            </section>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <div class="site-footer__col site-footer__col--brand">
+                <h2 class="site-footer__brand">브레드 빵공장</h2>
+                <p class="site-footer__meta">
+                    대표 브레드 <span aria-hidden="true">|</span> 사업자등록번호 000-00-00000<br>
+                    주소 서울특별시 강남구<br>
+                    대표 메일 xxxxx@xxxxx.com<br>
+                    유지보수 문의 xxxxxx@xxxxxx.com
+                </p>
+                <p class="site-footer__legal">
+                    <a href="#" class="site-footer__link">개인정보처리방침</a>
+                </p>
+                <p class="site-footer__copy">COPYRIGHT BREAD BAKERY ALL RIGHTS RESERVED.</p>
+            </div>
+            <nav class="site-footer__col" aria-labelledby="footer-nav-intro">
+                <h3 id="footer-nav-intro" class="site-footer__heading">회사소개</h3>
+                <ul class="site-footer__list">
+                    <li><a href="#">인사말</a></li>
+                    <li><a href="#">회사연혁</a></li>
+                    <li><a href="#">오시는길</a></li>
+                </ul>
+            </nav>
+            <nav class="site-footer__col" aria-labelledby="footer-nav-product">
+                <h3 id="footer-nav-product" class="site-footer__heading">생산과정</h3>
+                <ul class="site-footer__list">
+                    <li><a href="#">대표 제품</a></li>
+                    <li><a href="#">기능 안내</a></li>
+                    <li><a href="#">도입 사례</a></li>
+                </ul>
+            </nav>
+            <nav class="site-footer__col" aria-labelledby="footer-nav-online">
+                <h3 id="footer-nav-online" class="site-footer__heading">제품소개</h3>
+                <ul class="site-footer__list">
+                    <li><a href="#">견적 문의</a></li>
+                    <li><a href="#">상담 신청</a></li>
+                    <li><a href="#">자주 묻는 질문</a></li>
+                </ul>
+            </nav>
+            <nav class="site-footer__col" aria-labelledby="footer-nav-community">
+                <h3 id="footer-nav-community" class="site-footer__heading">공지사항</h3>
+                <ul class="site-footer__list">
+                    <li><a href="#">공지사항</a></li>
+                    <li><a href="#">자료실</a></li>
+                    <li><a href="#">이벤트</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
